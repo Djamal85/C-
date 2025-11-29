@@ -1,0 +1,14 @@
+C:\Users\HP\source\repos\L3IAGE2026\Welcome\bin\Debug\net10.0\Welcome.exe
+C:\Users\HP\source\repos\L3IAGE2026\Welcome\bin\Debug\net10.0\Welcome.deps.json
+C:\Users\HP\source\repos\L3IAGE2026\Welcome\bin\Debug\net10.0\Welcome.runtimeconfig.json
+C:\Users\HP\source\repos\L3IAGE2026\Welcome\bin\Debug\net10.0\Welcome.dll
+C:\Users\HP\source\repos\L3IAGE2026\Welcome\bin\Debug\net10.0\Welcome.pdb
+C:\Users\HP\source\repos\L3IAGE2026\Welcome\obj\Debug\net10.0\Welcome.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\L3IAGE2026\Welcome\obj\Debug\net10.0\Welcome.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\L3IAGE2026\Welcome\obj\Debug\net10.0\Welcome.AssemblyInfo.cs
+C:\Users\HP\source\repos\L3IAGE2026\Welcome\obj\Debug\net10.0\Welcome.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\L3IAGE2026\Welcome\obj\Debug\net10.0\Welcome.dll
+C:\Users\HP\source\repos\L3IAGE2026\Welcome\obj\Debug\net10.0\refint\Welcome.dll
+C:\Users\HP\source\repos\L3IAGE2026\Welcome\obj\Debug\net10.0\Welcome.pdb
+C:\Users\HP\source\repos\L3IAGE2026\Welcome\obj\Debug\net10.0\Welcome.genruntimeconfig.cache
+C:\Users\HP\source\repos\L3IAGE2026\Welcome\obj\Debug\net10.0\ref\Welcome.dll

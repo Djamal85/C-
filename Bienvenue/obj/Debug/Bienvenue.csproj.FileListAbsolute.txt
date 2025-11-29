@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\L3IAGE2026\Bienvenue\bin\Debug\Bienvenue.exe.config
+C:\Users\HP\source\repos\L3IAGE2026\Bienvenue\bin\Debug\Bienvenue.exe
+C:\Users\HP\source\repos\L3IAGE2026\Bienvenue\bin\Debug\Bienvenue.pdb
+C:\Users\HP\source\repos\L3IAGE2026\Bienvenue\obj\Debug\Bienvenue.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\L3IAGE2026\Bienvenue\obj\Debug\Bienvenue.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\L3IAGE2026\Bienvenue\obj\Debug\Bienvenue.exe
+C:\Users\HP\source\repos\L3IAGE2026\Bienvenue\obj\Debug\Bienvenue.pdb
